@@ -1,0 +1,47 @@
+2025-12-30 21:36:15,993 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:38:54,889 | INFO | Placing MARKET BUY order | BTCUSDT | Qty: 178.0
+2025-12-30 21:38:55,595 | ERROR | Market order failed: APIError(code=-2019): Margin is insufficient.
+2025-12-30 21:46:40,064 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:47:00,585 | ERROR | Input validation error: Side must be BUY or SELL
+2025-12-30 21:47:07,157 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:47:22,138 | INFO | Fetched account information
+2025-12-30 21:47:22,138 | INFO | Placing MARKET BUY order | BTCUSDT | Qty: 178.0
+2025-12-30 21:47:22,289 | ERROR | Market order failed: APIError(code=-2019): Margin is insufficient.
+2025-12-30 21:50:06,567 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:50:06,712 | ERROR | Account fetch failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-30 21:50:47,694 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:51:47,389 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:51:47,996 | ERROR | Account fetch failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2025-12-30 21:52:03,719 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:52:04,383 | ERROR | Account fetch failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2025-12-30 21:52:20,123 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:52:20,791 | INFO | Fetched account information
+2025-12-30 21:53:01,165 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:53:01,837 | INFO | Fetched account information
+2025-12-30 21:54:05,988 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:54:06,140 | ERROR | Account fetch failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-30 21:54:14,933 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:54:15,082 | ERROR | Account fetch failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-12-30 21:54:52,513 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:54:53,146 | ERROR | Account fetch failed: APIError(code=-2008): Invalid Api-Key ID.
+2025-12-30 21:55:08,949 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:55:09,686 | INFO | Fetched account information
+2025-12-30 21:57:50,578 | INFO | Connected to Binance Futures Testnet
+2025-12-30 21:57:51,383 | INFO | Fetched account information
+2025-12-30 22:15:08,651 | ERROR | main | Execution failed: API keys not set in environment variables
+2025-12-30 22:17:14,920 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-30 22:17:14,920 | INFO | market_orders | Placing MARKET BUY | BTCUSDT | qty=0.01
+2025-12-30 22:26:08,013 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-30 22:26:08,013 | INFO | market_orders | Placing MARKET BUY | BTCUSDT | qty=0.01
+2025-12-30 22:26:08,656 | INFO | market_orders | Market order placed | orderId=11269703221
+2025-12-30 22:31:57,678 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-30 22:31:57,678 | INFO | cancel_order | Cancelling order | BTCUSDT | orderId=11269703221
+2025-12-30 22:31:58,315 | ERROR | main | Execution failed: APIError(code=-2011): Unknown order sent.
+2025-12-30 22:36:55,615 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-30 22:36:55,617 | INFO | market_orders | Placing MARKET BUY | BTCUSDT | qty=0.03
+2025-12-30 22:36:56,310 | INFO | market_orders | Market order placed | orderId=11269876983
+2025-12-30 22:37:27,419 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-30 22:37:27,435 | INFO | cancel_all_orders | Cancelling ALL open orders | BTCUSDT
+2025-12-30 22:37:28,082 | INFO | cancel_all_orders | All open orders cancelled | BTCUSDT
+2025-12-30 22:42:12,786 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-30 22:42:13,964 | INFO | close_all_positions | Closing position | BTCUSDT | qty=0.03
