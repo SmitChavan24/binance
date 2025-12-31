@@ -88,3 +88,50 @@
 2025-12-31 19:41:34,228 | INFO | grid_strategy | Grid level 3 placed
 2025-12-31 19:41:35,040 | INFO | grid_strategy | Grid level 4 placed
 2025-12-31 19:41:35,515 | INFO | grid_strategy | Grid level 5 placed
+2025-12-31 19:52:53,630 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:52:53,632 | INFO | market_orders | Placing MARKET BUY | BTCUSDT | qty=0.02
+2025-12-31 19:52:54,535 | INFO | market_orders | Market order placed | orderId=11288323214
+2025-12-31 19:53:52,413 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:53:52,413 | INFO | limit_orders | Placing LIMIT BUY | BTCUSDT | qty=0.02 | price=89000.0
+2025-12-31 19:53:53,363 | INFO | limit_orders | Order placed successfully - OrderID: 11288339838
+2025-12-31 19:54:48,877 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:54:48,877 | INFO | stop_limit | STOP-LIMIT BUY | BTCUSDT | qty=0.05 | stop=89000.0 | limit=89100.0
+2025-12-31 19:55:23,235 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:55:23,235 | INFO | oco | Opening Futures position | BUY 0.03 BTCUSD
+2025-12-31 19:55:24,122 | ERROR | main | Execution failed: APIError(code=-1121): Invalid symbol.
+2025-12-31 19:55:49,712 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:55:49,712 | INFO | oco | Opening Futures position | BUY 0.05 BTCUSDT
+2025-12-31 19:55:50,669 | INFO | oco | Entry order placed
+2025-12-31 19:55:50,816 | INFO | oco | Position opened | Size: 0.09
+2025-12-31 19:55:50,997 | INFO | oco | Take profit order placed
+2025-12-31 19:55:51,432 | ERROR | main | Execution failed: APIError(code=-2021): Order would immediately trigger.
+2025-12-31 19:56:31,491 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:56:31,493 | INFO | oco | Opening Futures position | BUY 0.05 BTCUSDT
+2025-12-31 19:56:32,406 | INFO | oco | Entry order placed
+2025-12-31 19:56:32,553 | INFO | oco | Position opened | Size: 0.14
+2025-12-31 19:56:32,716 | ERROR | main | Execution failed: APIError(code=-4130): An open stop or take profit order with GTE and closePosition in the direction is existing.
+2025-12-31 19:57:43,690 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:57:44,800 | INFO | twap | TWAP started | BTCUSDT | total=0.06 | slices=5 | precision=3
+2025-12-31 19:57:44,949 | INFO | twap | TWAP slice 1/5 executed
+2025-12-31 19:57:55,103 | INFO | twap | TWAP slice 2/5 executed
+2025-12-31 19:58:05,492 | INFO | twap | TWAP slice 3/5 executed
+2025-12-31 19:58:15,647 | INFO | twap | TWAP slice 4/5 executed
+2025-12-31 19:58:25,796 | INFO | twap | TWAP slice 5/5 executed
+2025-12-31 19:59:11,269 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:59:11,269 | INFO | grid_strategy | Grid strategy started | BTCUSDT
+2025-12-31 19:59:12,403 | INFO | grid_strategy | Grid level 1 placed
+2025-12-31 19:59:12,692 | INFO | grid_strategy | Grid level 2 placed
+2025-12-31 19:59:12,978 | INFO | grid_strategy | Grid level 3 placed
+2025-12-31 19:59:13,562 | INFO | grid_strategy | Grid level 4 placed
+2025-12-31 19:59:14,143 | INFO | grid_strategy | Grid level 5 placed
+2025-12-31 19:59:59,235 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 19:59:59,235 | INFO | cancel_all_orders | Cancelling ALL open orders | BTCUSDT
+2025-12-31 20:00:00,568 | INFO | cancel_all_orders | All open orders cancelled | BTCUSDT
+2025-12-31 20:00:15,499 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 20:00:16,439 | INFO | close_all_positions | Closing position | BTCUSDT | qty=0.3
+2025-12-31 20:02:50,791 | INFO | client | Connected to Binance USDT-M Futures
+2025-12-31 20:02:50,792 | INFO | oco | Opening Futures position | BUY 0.05 BTCUSDT
+2025-12-31 20:02:51,758 | INFO | oco | Entry order placed
+2025-12-31 20:02:51,903 | INFO | oco | Position opened | Size: 0.05
+2025-12-31 20:02:52,055 | INFO | oco | Take profit order placed
+2025-12-31 20:02:52,213 | INFO | oco | Stop loss order placed
